@@ -122,7 +122,7 @@ internal partial class PCT
                                          (LocalPlayer.HasStatus(Buffs.SubtractiveSpectrum) || //Free use from Starry Muse
                                           gauge.PalleteGauge >= 50 && ScenicCD > 35 || //Use freely before pooling
                                           gauge.PalleteGauge == 100 && LocalPlayer.HasStatus(Buffs.Aetherhues2)||  //Pool but don't overcap
-                                          gauge.PalleteGauge >= 50 && ScenicCD < 3 && scenicMuseEnabled); //Use As it is time to start buff window
+                                          gauge.PalleteGauge >= 50 && ScenicCD < 4 && scenicMuseEnabled); //Use As it is time to start buff window
 
         bool almostCappedOrCappedSteelMuse = GetRemainingCharges(SteelMuse) == GetMaxCharges(SteelMuse) ||
             GetRemainingCharges(SteelMuse) == GetMaxCharges(SteelMuse) - 1 && GetCooldownChargeRemainingTime(SteelMuse) < 3;
