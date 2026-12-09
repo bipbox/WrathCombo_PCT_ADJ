@@ -1,0 +1,21 @@
+{
+  "Author": "Team Wrath",
+  "Name": "Wrath Combo_pct",
+  "InternalName": "WrathCombo_pct",
+  "DalamudApiLevel": 15,
+  "Punchline": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
+  "Description": "Condenses combos and mutually exclusive abilities onto a single button - and then some.",
+  "RepoUrl": "https://github.com/bipbox/WrathCombo_PCT_ADJ",
+  "IconUrl": "https://s3.puni.sh/media/plugin/60/icon-2bwhkn3zf1f.png",
+  "Changelog": "You should know this..",
+  "Tags": [
+    "combo",
+    "wrath",
+    "wrathcombo",
+    "auto",
+    "autorotation",
+    "rotation",
+    "pve",
+    "pvp"
+  ]
+}
